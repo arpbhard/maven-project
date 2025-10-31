@@ -9,7 +9,7 @@ public class Greeter {
    * This is a constructor.
    */
   public Greeter() {
-
+    // TODO document why this constructor is empty
   }
 
   //TODO: Add javadoc comment
